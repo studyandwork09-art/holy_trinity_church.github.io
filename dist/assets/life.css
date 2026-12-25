@@ -1,0 +1,131 @@
+/* Жизнь церкви — the shared blue / RGB 245 238 222 visual language. */
+.life-page{background:var(--cream)}
+.life-hero{padding-block:clamp(36px,6vw,86px);background:radial-gradient(ellipse at 82% 15%,#377da0 0,transparent 58%),linear-gradient(125deg,#102f43,#18516e)}
+.life-hero-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(180px,.7fr);align-items:center;gap:35px}
+.life-hero .hero-copy{padding:10px 0}
+.life-hero h1{max-width:950px;line-height:1.04;font-size:clamp(46px,6vw,84px)}
+.life-hero .denomination{max-width:none;color:var(--cream);margin-top:16px}
+.life-verse{margin-top:35px;padding-top:24px;border-top:1px solid #f5eede45;max-width:780px;color:#fff;font-size:clamp(17px,1.6vw,22px);line-height:1.55}
+.life-verse p+p{font-size:17px;margin-top:8px;color:#d7e5ed}
+.life-hero .actions{margin-top:27px}
+.life-hero-mark{justify-self:center;display:grid;place-items:center;position:relative;width:min(100%,290px);aspect-ratio:1;border:1px solid #f5eede39;border-radius:50%;background:#102f4320}
+.life-hero-mark::before,.life-hero-mark::after{content:"";position:absolute;inset:15px;border:1px solid #f5eede22;border-radius:50%;pointer-events:none}
+.life-hero-mark::after{inset:-15px}
+.life-hero-mark img{width:53%;height:auto;max-height:70%;opacity:.94;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){.life-hero-mark{animation:photo-enter .85s var(--ease) both}}
+.life-content{background:var(--cream);padding-top:32px}
+.life-intro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.life-photo{position:relative;overflow:hidden;isolation:isolate;border-radius:var(--radius);background:var(--night);min-width:0}
+.life-photo .life-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:-2}
+.life-photo::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1}
+@media(prefers-reduced-motion:no-preference){
+  .life-photo .life-bg{transition:transform .65s var(--ease)}
+  .life-photo:hover .life-bg{transform:scale(1.035)}
+}
+.life-intro-card{min-height:290px;display:flex;align-items:flex-end;padding:28px 25px;box-shadow:0 12px 30px #102f4314}
+.life-intro-card::after{background:linear-gradient(180deg,#102f4320 10%,#102f4380 48%,#102f43f5 100%)}
+.life-intro-card h2{color:#fff;font-size:clamp(25px,2.65vw,38px);font-style:normal;font-weight:700;line-height:1.12;letter-spacing:-.03em}
+
+.life-heading{max-width:960px;margin-bottom:32px}
+.life-heading h2{margin-bottom:13px;font-size:clamp(34px,4.2vw,56px)}
+.life-heading p{max-width:890px;font-size:clamp(17px,1.7vw,21px);line-height:1.6}
+.life-ministries{padding-top:clamp(58px,6.6vw,95px);padding-bottom:54px}
+.life-ministry-grid{display:grid;gap:18px}
+.life-ministry{display:flex;align-items:center;min-height:306px;padding:38px 44px;background:var(--night);box-shadow:0 10px 28px #102f4313}
+.life-ministry .life-bg{width:60%;left:auto;object-position:58% center}
+.life-ministry::after{background:linear-gradient(100deg,#102f43 0%,#102f43 36%,#102f43f5 48%,#102f4390 66%,#102f430f 100%)}
+.life-ministry-copy{position:relative;max-width:760px;width:62%;color:#fff}
+.life-ministry h3{color:var(--cream);font-size:clamp(27px,3vw,40px);margin-bottom:15px;line-height:1.13}
+.life-ministry p{font-size:clamp(16px,1.48vw,19px);line-height:1.61;color:#fff}
+.life-ministry p+p{margin-top:9px}
+.life-more{margin-top:24px}
+.life-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.life-fact{min-height:210px;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px 20px}
+.life-fact::after{background:linear-gradient(115deg,#102f43ed,#102f43a8)}
+.life-fact strong{display:block;color:var(--cream);font-size:clamp(47px,5.8vw,75px);letter-spacing:-.055em;line-height:1;font-variant-numeric:tabular-nums}
+.life-fact p{color:#fff;margin-top:9px;font-size:17px;line-height:1.4;max-width:260px}
+.life-beliefs{padding-block:clamp(65px,8vw,105px)}
+.life-beliefs h2{max-width:1000px;margin-bottom:28px}
+.life-truths{margin:0;padding:0;display:grid;gap:13px;list-style:none}
+.life-truth{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:18px;padding:26px 26% 26px 30px;background:#fff;border:1px solid #dfe5e5;border-radius:18px;min-height:124px;align-content:center}
+.life-truth .life-bg{width:38%;left:auto;object-position:65% center}
+.life-truth::after{background:linear-gradient(90deg,#fff 0%,#fff 63%,#fffffff2 70%,#ffffff38 87%,#ffffff00 100%)}
+.life-truth-number{color:var(--blue);font-size:20px;line-height:1.45;font-weight:700;font-variant-numeric:tabular-nums}
+.life-truth p{position:relative;font-size:18px;line-height:1.5;color:var(--night)}
+.life-emphasis{color:var(--blue);font-weight:700}
+.life-foundations{padding-bottom:clamp(55px,6vw,84px)}
+.life-foundation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.life-foundation{display:flex;align-items:flex-end;min-height:315px;padding:30px}
+.life-foundation::after{background:linear-gradient(180deg,#102f4315 0%,#102f4366 28%,#102f43df 65%,#102f43fa 100%)}
+.life-foundation h3{color:var(--cream);font-size:clamp(24px,2.5vw,33px);margin-bottom:10px}
+.life-foundation p{color:white;font-size:18px;line-height:1.5;max-width:520px}
+.life-online{padding-bottom:clamp(50px,7vw,94px)}
+@media(max-width:900px){
+  .life-hero-grid{grid-template-columns:minmax(0,1.7fr) minmax(145px,.7fr)}
+  .life-hero-mark{width:82%}
+  .life-hero h1{font-size:clamp(43px,6.6vw,62px)}
+  .life-intro{gap:12px}
+  .life-intro-card{min-height:248px;padding:20px}
+  .life-intro-card h2{font-size:clamp(22px,3.2vw,29px)}
+  .life-ministry{padding:30px;min-height:290px}
+  .life-ministry-copy{width:70%}
+  .life-ministry::after{background:linear-gradient(100deg,#102f43 0%,#102f43 42%,#102f43ec 58%,#102f4399 75%,#102f4330 100%)}
+  .life-fact{min-height:190px}
+  .life-truth{padding:22px 24% 22px 22px;gap:10px;grid-template-columns:34px minmax(0,1fr)}
+  .life-truth p{font-size:17px}
+}
+@media(max-width:650px){
+  .life-hero-grid{display:block;position:relative}
+  .life-hero{padding:30px 0 37px}
+  .life-hero .hero-copy{padding:0}
+  .life-hero h1{font-size:clamp(43px,10.5vw,64px);max-width:95%}
+  .life-hero-mark{display:none}
+  .life-hero .denomination{font-size:18px}
+  .life-verse{margin-top:24px;padding-top:18px;font-size:18px}
+  .life-verse p+p{font-size:16px}
+  .life-hero .actions{margin-top:22px}
+  .life-content{padding-top:20px}
+  .life-intro{grid-template-columns:1fr;gap:12px}
+  .life-photo{border-radius:19px}
+  .life-intro-card{min-height:230px;padding:24px}
+  .life-intro-card h2{font-size:clamp(27px,7.3vw,35px);max-width:320px}
+  .life-heading{margin-bottom:24px}
+  .life-heading h2{font-size:35px;margin-bottom:12px}
+  .life-heading p{font-size:17px}
+  .life-ministries{padding-block:49px 40px}
+  .life-ministry-grid{gap:14px}
+  .life-ministry{display:block;min-height:0;padding:186px 23px 26px}
+  .life-ministry .life-bg{width:100%;height:230px;object-position:50% 40%}
+  .life-ministry::after{background:linear-gradient(180deg,#102f4300 0px,#102f4318 100px,#102f43df 195px,#102f43 230px)}
+  .life-ministry-copy{width:100%;max-width:none}
+  .life-ministry h3{font-size:29px;margin-bottom:12px}
+  .life-ministry p{font-size:17px;line-height:1.55}
+  .life-more{width:100%;margin-top:18px}
+  .life-facts{grid-template-columns:1fr;gap:12px}
+  .life-fact{min-height:157px;justify-content:flex-start;text-align:left;padding:23px}
+  .life-fact strong{font-size:56px}
+  .life-fact p{font-size:16px}
+  .life-fact::after{background:linear-gradient(90deg,#102f43f5 0%,#102f43c8 50%,#102f4375 100%)}
+  .life-beliefs{padding-block:52px}
+  .life-beliefs h2{font-size:35px;margin-bottom:22px}
+  .life-truths{gap:10px}
+  .life-truth{padding:104px 19px 21px;grid-template-columns:31px minmax(0,1fr);gap:10px;min-height:0}
+  .life-truth .life-bg{width:100%;height:132px;object-position:50% 44%}
+  .life-truth::after{background:linear-gradient(180deg,#fff0 0px,#fff0 48px,#ffffffe0 105px,#fff 132px)}
+  .life-truth-number{font-size:18px;line-height:1.5}
+  .life-truth p{font-size:17px;line-height:1.53}
+  .life-foundations{padding-bottom:48px}
+  .life-foundation-grid{grid-template-columns:1fr;gap:13px}
+  .life-foundation{min-height:280px;padding:23px}
+  .life-foundation h3{font-size:28px}
+  .life-foundation p{font-size:17px}
+}
+.life-ministry-number{display:block;color:#a8cadd;font-size:16px;line-height:1;font-weight:700;letter-spacing:.035em;margin-bottom:12px}
+
+/* Illustrated cards share the same elevation scale as home and contacts.
+   Content remains a calm, static reading surface; only the photo zooms. */
+.life-hero-mark{box-shadow:inset 0 1px 0 rgba(245,238,222,.11),var(--shadow-dark)}
+.life-hero-mark img{filter:drop-shadow(0 4px 12px rgba(5,24,36,.25))}
+.life-intro-card,.life-ministry,.life-fact,.life-foundation{box-shadow:var(--shadow-card)}
+.life-truth{box-shadow:var(--shadow-low);border-color:#e1e3df}
+.life-foundation{box-shadow:var(--shadow-raised)}

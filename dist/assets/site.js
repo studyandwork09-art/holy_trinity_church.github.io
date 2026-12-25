@@ -45,7 +45,7 @@
       record.target.classList.replace('reveal-pending', 'reveal-visible');
       reveal.unobserve(record.target);
     }), {threshold: 0.08, rootMargin: '0px 0px -12px 0px'});
-    document.querySelectorAll('.stats, .about h2, .about-story, .identity, .visit-copy, .church-gallery, .route-card, .faq h2, .faq-list, .faq-more, .online-inner, .contact-directions-copy, .contact-address-card, .donation-card').forEach(element => {
+    document.querySelectorAll('.stats, .about h2, .about-story, .identity, .visit-copy, .church-gallery, .route-card, .faq h2, .faq-list, .faq-more, .online-inner, .contact-directions-copy, .contact-address-card, .donation-card, .life-photo, .life-heading, .life-beliefs > h2, .life-more').forEach(element => {
       if (element.getBoundingClientRect().top < window.innerHeight - 12) return;
       element.classList.add('reveal-pending');
       reveal.observe(element);
