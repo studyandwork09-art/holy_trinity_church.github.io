@@ -42,7 +42,7 @@
 .life-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .life-fact{min-height:210px;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px 20px}
 .life-fact::after{background:linear-gradient(115deg,#102f43ed,#102f43a8)}
-.life-fact strong{display:block;color:var(--cream);font-size:clamp(47px,5.8vw,75px);letter-spacing:-.055em;line-height:1;font-variant-numeric:tabular-nums}
+.life-fact strong{display:block;font-weight:800;color:var(--cream);font-size:clamp(47px,5.8vw,75px);letter-spacing:-.055em;line-height:1;font-variant-numeric:tabular-nums}
 .life-fact p{color:#fff;margin-top:9px;font-size:17px;line-height:1.4;max-width:260px}
 .life-beliefs{padding-block:clamp(65px,8vw,105px)}
 .life-beliefs h2{max-width:1000px;margin-bottom:28px}
