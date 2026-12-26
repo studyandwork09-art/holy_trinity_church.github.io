@@ -563,3 +563,24 @@ dialog{box-shadow:var(--shadow-dark)}
     background-size:cover,cover,auto 130%;
   }
 }
+
+/* Home only — Manrope for the first word and a single oval CTA border. */
+.hero-title-lockup .hero-standard{
+  display:block;
+  font-family:Manrope,Arial,sans-serif;
+  font-size:clamp(48px,6.1vw,82px);
+  font-weight:700;
+  font-style:normal;
+  line-height:1.09;
+  letter-spacing:-.04em;
+  color:var(--cream);
+  margin-bottom:.09em;
+}
+.home-online .button-light::after{content:none}
+.home-online .button-light{
+  border:1.5px solid var(--slate-gold);
+  border-radius:999px;
+}
+@media(max-width:650px){
+  .hero-title-lockup .hero-standard{font-size:clamp(44px,11vw,62px)}
+}
