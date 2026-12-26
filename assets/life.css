@@ -129,3 +129,14 @@
 .life-intro-card,.life-ministry,.life-fact,.life-foundation{box-shadow:var(--shadow-card)}
 .life-truth{box-shadow:var(--shadow-low);border-color:#e1e3df}
 .life-foundation{box-shadow:var(--shadow-raised)}
+
+/* The same muted-gold accent and soft atmospheric photo treatment. */
+.life-hero-mark{border-color:rgba(198,174,118,.49);background:rgba(16,47,67,.18)}
+.life-hero-mark::before,.life-hero-mark::after{border-color:rgba(198,174,118,.24)}
+.life-intro-card::after{
+  background:linear-gradient(180deg,rgba(145,179,197,.12) 0%,rgba(33,72,93,.42) 44%,rgba(16,47,67,.96) 100%);
+}
+.life-foundation::after{
+  background:linear-gradient(180deg,rgba(145,179,197,.10) 0%,rgba(28,66,85,.48) 32%,rgba(16,47,67,.90) 73%,rgba(16,47,67,.98) 100%);
+}
+.life-verse{border-top-color:rgba(198,174,118,.40)}
